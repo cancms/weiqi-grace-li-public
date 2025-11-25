@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Weiqi Grace Li</title><link>https://cancms.github.io/weiqi-grace-li/</link><atom:link href="https://cancms.github.io/weiqi-grace-li/index.xml" rel="self" type="application/rss+xml"/><description>Weiqi Grace Li</description><generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Tue, 12 Aug 2025 00:00:00 +0000</lastBuildDate><image><url>https://cancms.github.io/weiqi-grace-li/media/icon_hu5766853815090235279.png</url><title>Weiqi Grace Li</title><link>https://cancms.github.io/weiqi-grace-li/</link></image><item><title>Augmented Reality Exergame for Promoting Learning Outcomes in Sports</title><link>https://cancms.github.io/weiqi-grace-li/research/augmented-reality/</link><pubDate>Sat, 05 Aug 2023 00:00:00 +0000</pubDate><guid>https://cancms.github.io/weiqi-grace-li/research/augmented-reality/</guid><description>&lt;div class="section-card">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Weiqi Grace Li</title><link>https://cancms.github.io/weiqi-grace-li-public/</link><atom:link href="https://cancms.github.io/weiqi-grace-li-public/index.xml" rel="self" type="application/rss+xml"/><description>Weiqi Grace Li</description><generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Tue, 12 Aug 2025 00:00:00 +0000</lastBuildDate><image><url>https://cancms.github.io/weiqi-grace-li-public/media/icon_hu5766853815090235279.png</url><title>Weiqi Grace Li</title><link>https://cancms.github.io/weiqi-grace-li-public/</link></image><item><title>Augmented Reality Exergame for Promoting Learning Outcomes in Sports</title><link>https://cancms.github.io/weiqi-grace-li-public/research/augmented-reality/</link><pubDate>Sat, 05 Aug 2023 00:00:00 +0000</pubDate><guid>https://cancms.github.io/weiqi-grace-li-public/research/augmented-reality/</guid><description>&lt;div class="section-card">
 &lt;div class="section-title">🧩 Overview&lt;/div>
 &lt;p>
 SmashMate is an AR-based badminton training system built on Microsoft HoloLens 2.
@@ -20,7 +20,7 @@ Under review at &lt;span class="pub-venue">International Journal of Human–Comp
 &lt;li>Developed AR training environment using Unity and HoloLens 2&lt;/li>
 &lt;li>Conducted user testing and analyzed performance data&lt;/li>
 &lt;/ul>
-&lt;/div></description></item><item><title>Cross-Scale Gamified Learning System for Circuit Education</title><link>https://cancms.github.io/weiqi-grace-li/research/cross-scale/</link><pubDate>Tue, 12 Aug 2025 00:00:00 +0000</pubDate><guid>https://cancms.github.io/weiqi-grace-li/research/cross-scale/</guid><description>&lt;div class="section-card">
+&lt;/div></description></item><item><title>Cross-Scale Gamified Learning System for Circuit Education</title><link>https://cancms.github.io/weiqi-grace-li-public/research/cross-scale/</link><pubDate>Tue, 12 Aug 2025 00:00:00 +0000</pubDate><guid>https://cancms.github.io/weiqi-grace-li-public/research/cross-scale/</guid><description>&lt;div class="section-card">
 &lt;div class="section-title">🧩 Overview&lt;/div>
 &lt;p>
 This project, developed as my Master’s thesis, explores a cross-scale gamified learning system
@@ -42,7 +42,7 @@ to be published in &lt;span class="pub-venue">Springer CCIS Proceedings&lt;/span
 &lt;p class="pub-item subtle">
 Full version in preparation for CHI 2026 submission.
 &lt;/p>
-&lt;/div></description></item><item><title>LLM-Supported Creative Project-Based Learning</title><link>https://cancms.github.io/weiqi-grace-li/research/llm-supported/</link><pubDate>Fri, 22 Mar 2024 00:00:00 +0000</pubDate><guid>https://cancms.github.io/weiqi-grace-li/research/llm-supported/</guid><description>&lt;div class="section-card">
+&lt;/div></description></item><item><title>LLM-Supported Creative Project-Based Learning</title><link>https://cancms.github.io/weiqi-grace-li-public/research/llm-supported/</link><pubDate>Fri, 22 Mar 2024 00:00:00 +0000</pubDate><guid>https://cancms.github.io/weiqi-grace-li-public/research/llm-supported/</guid><description>&lt;div class="section-card">
 &lt;div class="section-title">🧩 Overview&lt;/div>
 &lt;p>
 This research explores how Large Language Models (LLMs), such as ChatGPT, can support middle school students’ creativity during project-based learning (PBL).
@@ -71,7 +71,7 @@ Designing child-centric AI learning environments: Insights from an LLM-powered c
 &lt;/div>
 &lt;!-- 直接在最底部插入图片（不使用卡片&amp;无标题） -->
 &lt;img src="llm-figure.png" alt="LLM-supported PBL: classroom activity and framework figure">
-&lt;div class="fig-note">Classroom activity (left) and synthesized framework of ambivalent perspectives on LLMs in creativity (right).&lt;/div></description></item><item><title>Chinese Ink Painting-themed Cave Automatic Virtual Environment</title><link>https://cancms.github.io/weiqi-grace-li/research/chinese-ink-painting/</link><pubDate>Fri, 04 Aug 2023 00:00:00 +0000</pubDate><guid>https://cancms.github.io/weiqi-grace-li/research/chinese-ink-painting/</guid><description>&lt;div class="section-card">
+&lt;div class="fig-note">Classroom activity (left) and synthesized framework of ambivalent perspectives on LLMs in creativity (right).&lt;/div></description></item><item><title>Chinese Ink Painting-themed Cave Automatic Virtual Environment</title><link>https://cancms.github.io/weiqi-grace-li-public/research/chinese-ink-painting/</link><pubDate>Fri, 04 Aug 2023 00:00:00 +0000</pubDate><guid>https://cancms.github.io/weiqi-grace-li-public/research/chinese-ink-painting/</guid><description>&lt;div class="section-card">
 &lt;div class="section-title">🧩 Overview&lt;/div>
 &lt;p>
 This project is an immersive installation in ink wash style that presents Chinese cosmology.
@@ -97,7 +97,7 @@ enhancing the immersive experience.
 &lt;li>Kinect integration and debugging&lt;/li>
 &lt;li>Immersive narrative design&lt;/li>
 &lt;/ul>
-&lt;/div></description></item><item><title>Program Ambient Heat Transfer Behaviors on Objects through Fluidic Composites</title><link>https://cancms.github.io/weiqi-grace-li/research/program-ambient/</link><pubDate>Mon, 12 Jun 2023 00:00:00 +0000</pubDate><guid>https://cancms.github.io/weiqi-grace-li/research/program-ambient/</guid><description>&lt;div class="section-card">
+&lt;/div></description></item><item><title>Program Ambient Heat Transfer Behaviors on Objects through Fluidic Composites</title><link>https://cancms.github.io/weiqi-grace-li-public/research/program-ambient/</link><pubDate>Mon, 12 Jun 2023 00:00:00 +0000</pubDate><guid>https://cancms.github.io/weiqi-grace-li-public/research/program-ambient/</guid><description>&lt;div class="section-card">
 &lt;div class="section-title">🧩 Overview&lt;/div>
 &lt;p>
 Thermaterial is a novel composite material system that enables the programmable control of ambient heat transfer through embedded fluidic structures.
@@ -120,7 +120,7 @@ In &lt;span class="pub-venue">Extended Abstracts of the 2024 CHI Conference on H
 &lt;li>Contributed to design ideation and prototype fabrication&lt;/li>
 &lt;li>Participated in user experiments on thermal haptics and data collection&lt;/li>
 &lt;/ul>
-&lt;/div></description></item><item><title>Social Robot for Hybrid Meeting Engagement</title><link>https://cancms.github.io/weiqi-grace-li/research/social-robot/</link><pubDate>Sat, 10 Jun 2023 00:00:00 +0000</pubDate><guid>https://cancms.github.io/weiqi-grace-li/research/social-robot/</guid><description>&lt;div class="section-card">
+&lt;/div></description></item><item><title>Social Robot for Hybrid Meeting Engagement</title><link>https://cancms.github.io/weiqi-grace-li-public/research/social-robot/</link><pubDate>Sat, 10 Jun 2023 00:00:00 +0000</pubDate><guid>https://cancms.github.io/weiqi-grace-li-public/research/social-robot/</guid><description>&lt;div class="section-card">
 &lt;div class="section-title">🧩 Overview&lt;/div>
 &lt;p>
 This project explores how robot-mediated communication can enhance the presence of remote participants in hybrid group discussions.
@@ -151,4 +151,4 @@ In &lt;span class="pub-venue">Companion of HRI ’23&lt;/span>, ACM, 853–856.
 &lt;li>Qualitative video analysis&lt;/li>
 &lt;li>Co-authored both publications&lt;/li>
 &lt;/ul>
-&lt;/div></description></item><item><title/><link>https://cancms.github.io/weiqi-grace-li/admin/config.yml</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://cancms.github.io/weiqi-grace-li/admin/config.yml</guid><description/></item></channel></rss>
+&lt;/div></description></item><item><title/><link>https://cancms.github.io/weiqi-grace-li-public/admin/config.yml</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://cancms.github.io/weiqi-grace-li-public/admin/config.yml</guid><description/></item></channel></rss>

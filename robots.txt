@@ -1,3 +1,3 @@
 User-agent: *
 
-Sitemap: https://cancms.github.io/weiqi-grace-li/sitemap.xml
+Sitemap: https://cancms.github.io/weiqi-grace-li-public/sitemap.xml
